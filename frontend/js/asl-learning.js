@@ -49,15 +49,6 @@
       <path d="M28 46 Q20 52 28 56" stroke="#235347" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
     </svg>`,
 
-    'I LOVE YOU': `<svg viewBox="0 0 80 90" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="22" y="40" width="36" height="34" rx="10" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-      <rect x="8" y="44" width="16" height="9" rx="4.5" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-      <rect x="24" y="14" width="9" height="30" rx="4.5" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-      <rect x="35" y="34" width="9" height="10" rx="4.5" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-      <rect x="46" y="36" width="9" height="9" rx="4.5" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-      <rect x="57" y="18" width="8" height="26" rx="4" fill="#b8dfc2" stroke="#235347" stroke-width="1.5"/>
-    </svg>`,
-
     'HELP': `<svg viewBox="0 0 80 90" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="20" y="52" width="40" height="28" rx="12" fill="#c2d9c8" stroke="#235347" stroke-width="1.5"/>
       <rect x="16" y="30" width="48" height="26" rx="10" fill="#b8dfc2" stroke="#235347" stroke-width="2"/>
@@ -101,14 +92,6 @@
         { title: 'Extend index and middle fingers', text: 'Hold your dominant hand up with your index and middle fingers extended and together.' },
         { title: 'Extend your thumb', text: 'Also extend your thumb outward, forming a shape like the letter "N" or a snap position.' },
         { title: 'Snap fingers to thumb', text: 'Quickly bring your index and middle fingers down to tap your thumb twice. That\'s NO!' }
-      ]
-    },
-    'I LOVE YOU': {
-      label: 'Affection',
-      steps: [
-        { title: 'Extend thumb, index, and little finger', text: 'Hold up your dominant hand and extend your thumb, index finger, and little finger. Keep your middle and ring fingers folded down.' },
-        { title: 'Face your palm outward', text: 'Rotate your hand so your palm faces the person you are signing to.' },
-        { title: 'Hold the shape', text: 'Hold the handshape steady. This single sign combines I, L, and Y — meaning I LOVE YOU!' }
       ]
     },
     'HELP': {
